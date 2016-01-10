@@ -1,2 +1,1 @@
-Welcome to the ex-posto-facto wiki!
-`https://travis-ci.org/Programirame/ex-posto-facto.svg?branch=master`
+Travis CI : [![Build Status](https://travis-ci.org/Programirame/ex-posto-facto.svg?branch=master)](https://travis-ci.org/Programirame/ex-posto-facto)
