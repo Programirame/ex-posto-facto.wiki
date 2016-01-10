@@ -1,1 +1,1 @@
-Travis CI : [![Build Status](https://travis-ci.org/Programirame/ex-posto-facto.svg?branch=master)](https://travis-ci.org/Programirame/ex-posto-facto)
+Ex Post Facto project for Scrum Retrospective Boards
